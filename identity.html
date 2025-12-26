@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viralex | الهوية البصرية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #051622;
+            --neon-g: #89cf53;
+            --neon-c: #2ab2d1;
+        }
+
+        body {
+            background: var(--bg);
+            color: #fff;
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 80px 5% 50px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* الخلفية الشفافة (الشعار المائي) */
+        .bg-watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75vw;
+            opacity: 0.08; /* درجة الشفافية */
+            z-index: -1;
+            pointer-events: none;
+            filter: blur(1px);
+            animation: pulseBg 12s infinite ease-in-out;
+        }
+
+        @keyframes pulseBg {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.06; }
+            50% { transform: translate(-50%, -50%) scale(1.08); opacity: 0.12; }
+        }
+
+        h2.main-title {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 900;
+            margin-bottom: 50px;
+            background: linear-gradient(90deg, var(--neon-g), var(--neon-c));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-align: center;
+        }
+
+        .grid-modern {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            width: 100%;
+            max-width: 1200px;
+            z-index: 10;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 25px;
+            backdrop-filter: blur(15px);
+            transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-align: right;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-15px);
+            border-color: var(--neon-g);
+            background: rgba(255, 255, 255, 0.05);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .icon-circle {
+            width: 55px; height: 55px;
+            background: linear-gradient(45deg, var(--neon-g), var(--neon-c));
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 15px rgba(137, 207, 83, 0.4);
+        }
+
+        h3 { color: var(--neon-c); font-size: 1.8rem; margin-bottom: 15px; font-weight: 700; }
+        p { color: rgba(255,255,255,0.8); line-height: 1.8; font-size: 1.1rem; font-weight: 300; }
+
+        .back-btn {
+            margin-top: 60px;
+            padding: 12px 45px;
+            border: 2px solid var(--neon-g);
+            color: var(--neon-g);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.4s;
+            z-index: 20;
+            background: transparent;
+        }
+
+        .back-btn:hover {
+            background: var(--neon-g);
+            color: var(--bg);
+            box-shadow: 0 0 30px var(--neon-g);
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .bg-watermark { width: 130vw; }
+        }
+    </style>
+</head>
+<body>
+
+    <img src="احمد-بشير-1-1.jpg" class="bg-watermark" alt="Viralex Background">
+
+    <h2 class="main-title">هوية Viralex</h2>
+
+    <div class="grid-modern">
+        <div class="glass-card">
+            <div class="icon-circle"></div>
+            <h3>الرؤية</h3>
+            <p>أن نكون البوابة الرقمية الأولى التي تعبر من خلالها العلامات التجارية نحو العالمية بلمح البصر، محققين انتشاراً يتجاوز التوقعات.</p>
+        </div>
+
+        <div class="glass-card">
+            <div class="icon-circle"></div>
+            <h3>الرسالة</h3>
+            <p>تسخير خوارزميات الانتشار والذكاء العاطفي لخلق محتوى يتفاعل معه الملايين تلقائياً، وبناء علاقة مستدامة بين العلامة وجمهورها.</p>
+        </div>
+
+        <div class="glass-card">
+            <div class="icon-circle"></div>
+            <h3>الأهداف</h3>
+            <p>تحقيق النمو الانفجاري لشركائنا، تعزيز الوعي بالعلامة التجارية في وقت قياسي، وضمان الاستدامة في التأثير الرقمي المتغير.</p>
+        </div>
+
+        <div class="glass-card" style="border-color: var(--neon-c);">
+            <div class="icon-circle" style="background: linear-gradient(45deg, var(--neon-c), #fff);"></div>
+            <h3>الاستراتيجية</h3>
+            <p>تحليل دقيق لبيانات الترند (Trend Analysis) ودمجها بروح علامتك التجارية لضمان انطلاق "عدوى إيجابية" مدروسة ومؤثرة.</p>
+        </div>
+    </div>
+
+    <a href="index.html" class="back-btn">العودة للرئيسية ←</a>
+
+</body>
+</html>

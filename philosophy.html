@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viralex | دليل الهوية البصرية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #051622;
+            --neon-g: #89cf53;
+            --neon-c: #2ab2d1;
+            --glass: rgba(255, 255, 255, 0.03);
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            background: var(--bg);
+            color: #fff;
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 40px 5%;
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1100px; margin: auto; }
+
+        /* الهيدر الرئيسي */
+        .guide-intro {
+            background: var(--glass);
+            padding: 60px 40px;
+            border-radius: 25px;
+            border-right: 8px solid var(--neon-g);
+            margin-bottom: 50px;
+            backdrop-filter: blur(10px);
+            text-align: center;
+        }
+        .guide-intro h1 { color: var(--neon-g); font-size: clamp(2rem, 5vw, 3.5rem); margin: 0; font-weight: 900; }
+        .guide-intro p { color: #ccc; font-size: 1.2rem; margin-top: 15px; }
+
+        /* العنوان الرئيسي الكبير */
+        .main-category-title {
+            background: linear-gradient(90deg, var(--neon-g), var(--neon-c));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 2.8rem;
+            text-align: center;
+            margin: 100px 0 50px;
+            font-weight: 900;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 20px;
+        }
+
+        /* العناوين الفرعية */
+        .sub-section-title {
+            color: #fff;
+            font-size: 1.8rem;
+            margin: 40px 0 25px;
+            padding-right: 15px;
+            border-right: 4px solid var(--neon-c);
+            font-weight: 700;
+        }
+
+        /* تنسيق الصفوف (نص + صورة) */
+        .content-row {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 30px;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.01);
+            margin-bottom: 30px;
+            padding: 30px;
+            border-radius: 25px;
+            border: 1px solid var(--border);
+            transition: 0.4s;
+        }
+        .content-row:hover {
+            border-color: var(--neon-g);
+            background: rgba(137, 207, 83, 0.02);
+            transform: translateY(-5px);
+        }
+
+        .text-part h3 { color: var(--neon-c); margin-top: 0; font-size: 1.5rem; }
+        .text-part p { color: rgba(255,255,255,0.8); font-size: 1.1rem; margin: 0; }
+
+        /* حاوية الصورة */
+        .img-part {
+            width: 100%; height: 220px;
+            background: var(--glass);
+            border-radius: 20px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px dashed var(--border);
+        }
+        .img-part img { max-width: 90%; max-height: 90%; object-fit: contain; }
+
+        /* تمييز الألوان */
+        .color-dot {
+            display: inline-block;
+            width: 15px; height: 15px;
+            border-radius: 50%;
+            margin-left: 10px;
+            box-shadow: 0 0 10px currentColor;
+        }
+
+        /* تنسيق قسم الخط */
+        .font-specimen {
+            font-size: 2rem;
+            font-weight: 900;
+            background: var(--glass);
+            padding: 20px;
+            border-radius: 15px;
+            display: block;
+            margin-top: 15px;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        .btn-back {
+            display: block; width: fit-content; margin: 80px auto;
+            padding: 15px 60px; border: 2px solid var(--neon-g);
+            color: var(--neon-g); text-decoration: none; border-radius: 50px;
+            font-weight: bold; transition: 0.4s;
+        }
+        .btn-back:hover { background: var(--neon-g); color: var(--bg); box-shadow: 0 0 40px var(--neon-g); }
+
+        @media (max-width: 850px) {
+            .content-row { grid-template-columns: 1fr; }
+            .img-part { height: 200px; order: -1; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <header class="guide-intro">
+        <h1>دليل الهوية البصرية</h1>
+        <p>مشروع Viralex - نحو انتشار رقمي ذكي ومتسارع</p>
+    </header>
+
+    <h2 class="main-category-title">معاني الشعار</h2>
+
+    <h3 class="sub-section-title">أولاً: تحليل الرموز</h3>
+    <div class="content-row">
+        <div class="text-part">
+            <h3>1. الأسهم الخارجة</h3>
+            <p>ترمز إلى النمو، التوسع، والوصول إلى أكبر عدد من الناس؛ مما يعكس الطموح في الانتشار العالمي.</p>
+        </div>
+        <div class="img-part"><img src="arrows-concept.png" alt="Arrows"></div>
+    </div>
+
+    <div class="content-row">
+        <div class="text-part">
+            <h3>2. الدوائر المتدرجة (حرف C)</h3>
+            <p>ترمز إلى موجات انتشار تشبه موجات الراديو، مما يجسد التواصل الرقمي والانتشار الفيروسي (Viral).</p>
+        </div>
+        <div class="img-part"><img src="waves-concept.png" alt="Waves"></div>
+    </div>
+
+    <h3 class="sub-section-title">ثانياً: ألوان الشعار</h3>
+    <div class="content-row">
+        <div class="text-part">
+            <h3><span class="color-dot" style="background: var(--neon-c); color: var(--neon-c);"></span>الازرق السماوي</h3>
+            <p>يرمز إلى التقنية، الابتكار، والموثوقية العالية. يعكس الجانب التقني والاحترافي للعلامة التجارية.</p>
+        </div>
+        <div class="img-part"><img src="blue-color.png" alt="Blue"></div>
+    </div>
+
+    <div class="content-row">
+        <div class="text-part">
+            <h3><span class="color-dot" style="background: var(--neon-g); color: var(--neon-g);"></span>الاخضر الفاتح</h3>
+            <p>يدل على النمو المستمر، الحيوية، وازدهار الأعمال. يمثل جانب النتائج الإيجابية وزيادة المتابعين.</p>
+        </div>
+        <div class="img-part"><img src="green-color.png" alt="Green"></div>
+    </div>
+
+    <h2 class="main-category-title">فلسفة الشعار</h2>
+
+    <div class="content-row">
+        <div class="text-part">
+            <h3>فكرة الشعار</h3>
+            <p>تتمحور حول مفهوم "الانتشار المنظم"؛ القدرة على تحويل أي رسالة تسويقية إلى محتوى فيروسي ينتشر بسرعة التقنية ودقة الاستراتيجية.</p>
+        </div>
+        <div class="img-part"><img src="philosophy-idea.png" alt="Idea"></div>
+    </div>
+
+    <div class="content-row">
+        <div class="text-part">
+            <h3>اسم الشعار (Viralex)</h3>
+            <p>مزيج مبتكر بين كلمة <b>Viral</b> (الانتشار المتسارع) و <b>Ex</b> المختصرة من Excellence أو Expertise (التميز والخبرة).</p>
+        </div>
+        <div class="img-part"><img src="name-concept.png" alt="Name"></div>
+    </div>
+
+    <h2 class="main-category-title">العناصر النصية</h2>
+
+    <div class="content-row">
+        <div class="text-part">
+            <h3>الخط المستخدم</h3>
+            <p>تم اعتماد خط <b>Cairo</b> كخط رسمي للهوية. يتميز بتوازنه بين الحروف العربية والإنجليزية ووضوحه العالي في القراءة الرقمية.</p>
+            <div class="font-specimen">Viralex - ڤايرالكس</div>
+        </div>
+        <div class="img-part"><img src="font-preview.png" alt="Font"></div>
+    </div>
+
+    <a href="index.html" class="btn-back">العودة للرئيسية ←</a>
+
+</div>
+
+</body>
+</html>
